@@ -4,11 +4,11 @@ A professional Retrieval-Augmented Generation (RAG) application that allows user
 
 ## Features
 
-- 📄 PDF document upload and processing
-- 🤖 AI-powered chat interface
-- 🔍 Source document citations
-- 💾 Conversation memory for follow-up questions
-- ⚡ Fast local vector search with FAISS
+-  PDF document upload and processing
+-  AI-powered chat interface
+-  Source document citations
+-  Conversation memory for follow-up questions
+-  Fast local vector search with FAISS
 
 ## Tech Stack
 
